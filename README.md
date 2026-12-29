@@ -1,11 +1,11 @@
-# 🌍 Climate Monitoring
+# Climate Monitoring
 ---
 ## Descrizione
 Climate Monitoring è un'applicazione finalizzata alla rilevazione e all'analisi di parametri climatici forniti da centri di monitoraggio sul territorio italiano.  
 Il sistema rende disponibili, sia a operatori ambientali sia a comuni cittadini, i dati climatici relativi alla propria zona di interesse.  
 Gli operatori possono creare nuove stazioni meteorologiche e inserire i vari parametri rilevati, mentre i cittadini possono visualizzare le previsioni meteorologiche.
 
-## 🏗️ Architettura del Sistema
+## Architettura del Sistema
 
 Il sistema è strutturato in **tre moduli principali** che comunicano tra loro tramite **RMI (Remote Method Invocation)**:
 
@@ -20,7 +20,7 @@ Il sistema è strutturato in **tre moduli principali** che comunicano tra loro t
 
 ---
 
-## 📊 Funzionalità e Database
+## Funzionalità e Database
 
 L'applicazione consente di:
 - Creare nuovi **centri di monitoraggio**
@@ -51,7 +51,7 @@ Il database **PostgreSQL (`dbCM`)** gestisce le seguenti entità:
 
 ---
 
-## 🚀 Installazione e Setup
+## Installazione e Setup
 
 ### Requisiti di Sistema
 - **Java JDK 17** o superiore  
@@ -61,7 +61,7 @@ Il database **PostgreSQL (`dbCM`)** gestisce le seguenti entità:
 
 ---
 
-## 👥 Autori
+## Autori
 - **Michael Bernasconi**
 - **Beatrice Balzarini**
 - **Iuri Antico**
